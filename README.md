@@ -14,9 +14,7 @@ A PCSX2 cheat that lets you manually skip Burnout Revenge's three startup movies
 ## Installation
 
 1. Extract `D224D348.pnach` into your PCSX2 cheats folder.
-2. Remove or disable any previous versions of this startup movie skip cheat.
-3. Enable cheats and enable **Startup Movie Skip - Sol v3** in the game's cheat settings, if your PCSX2 version displays individual cheats.
-4. Fully shut down the game and boot it normally. Do not resume a save state made with an older version of the cheat.
+2. Enable cheats and enable **Startup Movie Skip - Sol v3** in the game's cheat settings, if your PCSX2 version displays individual cheats.
 
 ## Usage
 
