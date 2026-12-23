@@ -18,16 +18,10 @@ A PCSX2 cheat that lets you manually skip Burnout Revenge's three startup movies
 
 ## Usage
 
-After the initial memory card check, briefly hold **START** on controller port 1 during each startup movie. Release START between movies.
+After the initial memory card check, briefly press **START** on controller port 1 during each startup movie. Release START between movies.
 
 The EA, Criterion and ATTR intro clips are targeted. Animated main menu backgrounds and other movies are excluded.
 
 ## How it works
 
 The patch uses PCSX2 conditional codes to check the active movie, playback state and controller input. It sets the existing decoder's stop-request byte, allowing the game to complete its normal movie shutdown. No injected executable code or code caves are required.
-
-## Notes
-
-- v3 was confirmed working by Jack on PCSX2.
-- Other game revisions and emulator configurations have not been verified.
-- Includes only the cheat; no game files or copyrighted movie assets are included.
